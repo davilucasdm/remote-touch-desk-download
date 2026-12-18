@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="style.css">
+<title>Manual do PC — Remote Touch Desk</title></head><body><main>
+<header class="top"><a href="index.html">Início</a><a href="manual-pc.html">Manual do PC</a><a href="manual-celular.html">Manual do celular</a></header>
+<h1>Manual do PC</h1>
+<p class="lead">Instalar leva uns 3 minutos. Você só faz isso uma vez.</p>
+<div class="card"><strong>O que você precisa</strong><ul><li>Windows 10 ou 11, com permissão de administrador.</li><li>Internet para o Tailscale (instalado junto, se faltar).</li><li>Um celular Android ou iPhone.</li></ul></div>
+
+<h2>1. Instalar</h2>
+<ol class="steps">
+<li>Abra o arquivo <code>RTD-Setup</code> que você baixou.</li>
+<li>Se o Windows mostrar <strong>“O Windows protegeu o computador”</strong>, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. Isso aparece porque o instalador ainda não tem assinatura paga.</li>
+<li>Quando perguntar se permite alterações, clique em <strong>Sim</strong>.</li>
+<li>Clique em <strong>Avançar</strong> até <strong>Concluir</strong>.</li>
+</ol>
+<div class="card ok"><strong>Deu certo quando…</strong> abre uma janela <em>Remote Touch Desk</em> com um QR Code.</div>
+
+<h2>2. Deixar a rede pronta</h2>
+<div class="card warn"><strong>Se o celular não achar o PC:</strong> o Windows pode ter marcado seu Wi-Fi como “Pública”. Vá em <strong>Configurações → Rede e Internet → Propriedades da rede</strong> e escolha <strong>Privada</strong>.</div>
+
+<h2>3. Usar no dia a dia</h2>
+<ul>
+<li>O programa fica na <strong>bandeja</strong> (perto do relógio). Clique no ícone para abrir a janela.</li>
+<li>Na aba <strong>Início</strong> aparece o <strong>código de 6 dígitos</strong>. Ele muda a cada minuto e é o que o celular pede para conectar.</li>
+<li>Na aba <strong>Celulares</strong> você vê quem está pareado e pode remover alguém.</li>
+</ul>
+
+<h2>4. Deixar alguém entrar de fora de casa</h2>
+<ol class="steps">
+<li>Abra <strong>Configurações → Acesso de fora</strong> e siga o passo a passo para colar a chave do Tailscale. Só uma vez.</li>
+<li>Na aba <strong>Convidados</strong>, digite o e-mail da pessoa e clique em <strong>Convidar</strong>.</li>
+</ol>
+
+<h2>5. Dar acesso por 24 horas (conexão rápida)</h2>
+<ol class="steps">
+<li>Em <strong>Configurações → Acesso web</strong>, ligue a opção. Se aparecer um aviso sobre HTTPS, siga o botão que abre o painel do Tailscale e ligue <strong>HTTPS Certificates</strong>. Depois clique em <strong>Verificar de novo</strong>.</li>
+<li>Em <strong>Convidados → Conexão rápida</strong>, clique em <strong>Gerar link e QR</strong> e envie à pessoa.</li>
+<li>O link abre <strong>uma vez só</strong> e vence em 30 minutos se ninguém usar. Depois de usado, vale <strong>24 horas</strong>.</li>
+<li>A pessoa ainda precisa do <strong>código de 6 dígitos</strong> do seu PC. Para cortar antes, use <strong>Encerrar agora</strong>.</li>
+</ol>
+<div class="card warn"><strong>Importante:</strong> se você convidou a pessoa pelo e-mail e ela aceitou, o Tailscale não deixa o programa remover o compartilhamento. Depois de encerrar, confira no painel do Tailscale (<strong>Machines → seu PC → Share</strong>) e remova a pessoa por lá.</div>
+
+<h2>Problemas comuns</h2>
+<div class="card"><strong>O celular não vê o PC.</strong> Os dois precisam estar no mesmo Wi-Fi, e a rede do Windows deve estar como “Privada”.</div>
+<div class="card"><strong>A tela do PC congela num pedido de administrador.</strong> É uma proteção do Windows. Confirme ou cancele direto no PC.</div>
+<div class="card"><strong>Desinstalar.</strong> Painel de Controle → Programas → Remote Touch Desk. O Tailscale não é removido, porque outros programas podem usá-lo.</div>
+<footer>Precisa de ajuda? Fale com quem te enviou o programa.</footer>
+</main></body></html>

@@ -1,8 +1,7 @@
-﻿# Remote Touch Desk: downloads
+# Remote Touch Desk: downloads e manuais
 
-Página de download do aplicativo Android do [Remote Touch Desk](https://github.com/davilucasdm/remote-touch-desk) (projeto pessoal de estudo).
+Página pública do [Remote Touch Desk](https://davilucasdm.github.io/remote-touch-desk-download/) (projeto pessoal de estudo): downloads e manuais passo a passo do PC e do celular (Android e iPhone).
 
-- Versão atual: 1.0.0 (veja a aba **Releases**).
 - Link direto do APK: https://github.com/davilucasdm/remote-touch-desk-download/releases/latest/download/RemoteTouchDesk.apk
 
-O código-fonte do projeto está em outro repositório. Este repositório guarda apenas a página e o QR Code de download.
+O código-fonte fica em outro repositório. Este guarda apenas a página, os manuais e o QR Code de download.

@@ -1,44 +1,32 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Remote Touch Desk: baixar o aplicativo</title>
-  <style>
-    body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6f9; color: #1b2027; }
-    main { max-width: 560px; margin: 0 auto; padding: 32px 20px 48px; }
-    h1 { font-size: 1.6rem; margin: 0 0 8px; }
-    p, li { line-height: 1.5; }
-    .card { background: #fff; border-radius: 12px; padding: 20px; margin-top: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
-    .btn { display: inline-block; background: #4f9dff; color: #fff; text-decoration: none; padding: 14px 22px; border-radius: 10px; font-weight: 600; }
-    .qr { display: block; width: 200px; height: 200px; margin: 12px auto 0; }
-    .muted { color: #5a6270; font-size: 0.92rem; }
-    code { background: #eef1f5; padding: 1px 6px; border-radius: 4px; }
-  </style>
-</head>
-<body>
-<main>
-  <h1>Remote Touch Desk</h1>
-  <p>Use o seu celular Android como uma tela touch do seu computador Windows.</p>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="style.css">
+<title>Remote Touch Desk — baixar e usar</title><meta name="description" content="Use o celular como tela touch do seu PC Windows. Downloads e manuais passo a passo."></head><body><main>
+<header class="top"><a href="index.html">Início</a><a href="manual-pc.html">Manual do PC</a><a href="manual-celular.html">Manual do celular</a></header>
+<h1>Remote Touch Desk</h1>
+<p class="lead">Veja a tela do seu PC no celular e controle com o dedo: toque, arraste e zoom. Gratuito, sem conta e sem anúncios.</p>
+<div class="card ok"><strong>Esta página só explica e entrega os arquivos.</strong> Ela não se conecta a nenhum computador e não guarda nada seu. O programa roda no seu PC e a conexão é entre o seu celular e ele.</div>
 
-  <div class="card">
-    <p><strong>No celular:</strong> toque no botão para baixar o aplicativo.</p>
-    <p><a class="btn" href="https://github.com/davilucasdm/remote-touch-desk-download/releases/latest/download/RemoteTouchDesk.apk">Baixar o aplicativo (APK)</a></p>
-    <p class="muted">Ou aponte a câmera do celular para o QR Code:</p>
-    <img class="qr" src="qr.svg" alt="QR Code para baixar o aplicativo">
-  </div>
+<h2>Como funciona, em 3 passos</h2>
+<ol class="steps">
+<li><strong>Instale no PC</strong> o programa Remote Touch Desk (Windows).</li>
+<li><strong>Instale no celular</strong> o app (Android) ou abra pelo navegador (iPhone).</li>
+<li><strong>Junte os dois</strong> escaneando o QR da janela do PC. Só na primeira vez.</li>
+</ol>
 
-  <div class="card">
-    <p><strong>Como instalar no celular</strong></p>
-    <ol>
-      <li>Abra o arquivo <code>RemoteTouchDesk.apk</code> baixado.</li>
-      <li>Se o Android pedir, permita instalar apps desconhecidos para o navegador ou gerenciador de arquivos.</li>
-      <li>Toque em <strong>Instalar</strong> e depois em <strong>Abrir</strong>.</li>
-    </ol>
-    <p class="muted">Para o PC: instale o programa Windows primeiro. O guia completo, com o pareamento por QR Code, está no repositório do projeto.</p>
-  </div>
+<h2>Baixar</h2>
+<div class="grid">
+<div class="card"><h3>No PC (Windows 10 ou 11)</h3>
+<p><span class="btn off">Instalador do PC: em breve</span></p>
+<p>O instalador será publicado nesta página na próxima versão. Enquanto isso, quem te indicou o programa envia o arquivo <code>RTD-Setup</code>.</p>
+<p><a href="manual-pc.html">Ver o manual do PC →</a></p></div>
+<div class="card"><h3>No celular Android</h3>
+<div class="row"><a class="btn" href="https://github.com/davilucasdm/remote-touch-desk-download/releases/latest/download/RemoteTouchDesk.apk">Baixar o app (APK)</a><img class="qr" src="qr.svg" alt="QR Code para baixar o APK"></div>
+<p>Dica: abra esta página no PC e escaneie o QR com o celular.</p>
+<p><a href="manual-celular.html">Ver o manual do celular →</a></p></div>
+</div>
+<div class="card"><h3>iPhone</h3><p>Não há app na loja da Apple. O iPhone usa a <strong>versão web</strong>, que o seu PC mesmo serve. Veja o <a href="manual-celular.html#iphone">passo a passo para iPhone</a>.</p></div>
 
-  <p class="muted">Projeto pessoal de estudo de Davi Lucas Dias Morais.</p>
-</main>
-</body>
-</html>
+<footer>Projeto pessoal de estudo. Código-fonte não publicado.</footer>
+</main></body></html>

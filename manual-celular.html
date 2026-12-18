@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="style.css">
+<title>Manual do celular — Remote Touch Desk</title></head><body><main>
+<header class="top"><a href="index.html">Início</a><a href="manual-pc.html">Manual do PC</a><a href="manual-celular.html">Manual do celular</a></header>
+<h1>Manual do celular</h1>
+<p class="lead">Escolha o seu aparelho:</p>
+<p><a class="btn" href="#android">Android</a><a class="btn sec" href="#iphone">iPhone</a><a class="btn sec" href="#rapida">Recebi um link rápido</a></p>
+<div class="card"><strong>Antes de começar:</strong> o programa Remote Touch Desk precisa estar instalado e aberto no PC (veja o <a href="manual-pc.html">manual do PC</a>).</div>
+
+<h2 id="android">Android</h2>
+<ol class="steps">
+<li>Toque em <a href="https://github.com/davilucasdm/remote-touch-desk-download/releases/latest/download/RemoteTouchDesk.apk">Baixar o app (APK)</a>. O arquivo é grande (cerca de 175 MB): prefira Wi-Fi.</li>
+<li>Abra o arquivo baixado. Se o Android avisar sobre <strong>apps desconhecidos</strong>, toque em <strong>Configurações</strong> e permita para o navegador que você usou. Volte e toque em <strong>Instalar</strong>.</li>
+<li>Abra o app e toque em <strong>Escanear QR</strong>. Aponte para o QR da janela do PC.</li>
+<li>Crie uma <strong>senha</strong> com pelo menos 8 caracteres. Toque no <strong>olho</strong> para conferir o que digitou. <strong>Ela não pode ser recuperada</strong>: anote em lugar seguro.</li>
+<li>Pronto: o PC aparece na lista. Toque nele, digite a senha e o <strong>código de 6 dígitos</strong> da janela do PC.</li>
+</ol>
+<div class="card ok"><strong>Deu certo quando…</strong> a tela do PC aparece no celular e o seu dedo funciona como mouse touch.</div>
+<h3>Gestos</h3>
+<ul><li><strong>Tocar:</strong> clique.</li><li><strong>Arrastar:</strong> mover janelas e rolar.</li><li><strong>Dois dedos:</strong> zoom na imagem.</li><li><strong>Desconectar:</strong> botão no topo da tela. O celular gira para a horizontal ao conectar.</li></ul>
+
+<h2 id="iphone">iPhone</h2>
+<p>Não existe app para iPhone, mas a versão <strong>web</strong> faz o mesmo e vive no seu PC. Você vai precisar do <strong>endereço do PC</strong> e de um <strong>link de pareamento</strong>, que o dono do PC te passa.</p>
+<ol class="steps">
+<li>Na App Store, instale o <strong>Tailscale</strong> (grátis) e entre com a sua conta. O dono do PC tem que ter compartilhado o PC com você por e-mail: aceite o convite.</li>
+<li>Deixe o Tailscale <strong>ligado</strong>.</li>
+<li>No <strong>Safari</strong>, abra o endereço do PC (parece com <code>https://nome-do-pc.…ts.net</code>).</li>
+<li>Siga o pareamento (cole o link recebido) e crie a senha.</li>
+<li>Para ter um ícone como app: toque em <strong>Compartilhar</strong> e depois em <strong>Adicionar à Tela de Início</strong>.</li>
+</ol>
+<div class="card warn"><strong>Diferenças do iPhone:</strong><ul><li>Gire o aparelho para a horizontal quando o app pedir.</li><li>O teclado abre só pelo botão do app.</li><li>O som começa depois do primeiro toque na tela.</li><li>Sem o Tailscale ligado, o endereço não abre. É de propósito, por segurança.</li></ul></div>
+<p>No Android também dá para usar assim, sem instalar o APK: abra o endereço no Chrome e use o menu <strong>Instalar app</strong>.</p>
+
+<h2 id="rapida">Recebi um link rápido (24 horas)</h2>
+<ol class="steps">
+<li>Deixe o <strong>Tailscale ligado</strong> no celular.</li>
+<li>Abra o link (ou escaneie o QR) no navegador. Ele <strong>só abre uma vez</strong> e vence em 30 minutos. Se der erro, peça outro.</li>
+<li>Confirme seu nome e toque em <strong>Entrar</strong>.</li>
+<li>Digite o <strong>código de 6 dígitos</strong> da janela do PC. Não há senha neste modo.</li>
+</ol>
+<div class="card">O acesso dura 24 horas e some sozinho. O dono do PC pode encerrar antes.</div>
+
+<h2>Problemas comuns</h2>
+<div class="card"><strong>O PC não aparece.</strong> Em casa: mesmo Wi-Fi do PC. Fora de casa: Tailscale <strong>Conectado</strong> no PC e no celular.</div>
+<div class="card"><strong>“Senha incorreta”.</strong> Toque no olho para conferir. Depois de 5 erros, espere 1 minuto.</div>
+<div class="card"><strong>“Código incorreto ou vencido”.</strong> O código muda a cada minuto. Use o que está na janela do PC agora.</div>
+<div class="card"><strong>“Este link já foi usado ou venceu”.</strong> Links rápidos valem uma vez só. Peça um novo ao dono do PC.</div>
+<footer>Precisa de ajuda? Fale com quem te enviou o programa.</footer>
+</main></body></html>
